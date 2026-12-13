@@ -81,7 +81,7 @@ Ove funkcionalnosti omogućavaju lako deljenje grafova, ponovno korišćenje tes
 
 ---
 
-## ⚙️ Build & Run
+## ⚙️ Izgradnja & Pokretanje
 
 ### 🔧 Preduslovi
 
