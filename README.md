@@ -110,7 +110,7 @@ Za izgradnju i pokretanje projekta potrebno je:
 
 ```bash
 # 1️⃣ Kloniranje repozitorijuma (SSH)
-git clone git@gitlab.com:matf-bg-ac-rs/course-rs/projects-2025-2026/AlgoVision.git
+git clone git@github.com:miona7/AlgoVision.git
 cd /putanja/do/projekta
 
 # 2️⃣ Kreiranje build direktorijuma
@@ -130,7 +130,7 @@ cmake --build build
 
 ```powershell
 # 1️⃣ Kloniranje repozitorijuma (SSH)
-git clone git@gitlab.com:matf-bg-ac-rs/course-rs/projects-2025-2026/AlgoVision.git
+git clone git@github.com:miona7/AlgoVision.git
 cd C:\putanja\do\projekta
 
 # 2️⃣ Kreiranje build direktorijuma
@@ -152,9 +152,9 @@ cmake --build build
 ---
 
 # 👩‍💻👨‍💻 Autori:
- - <a href="https://gitlab.com/miona7">Miona Sretenović 133/2022</a>
+ - <a href="https://github.com/miona7">Miona Sretenović 133/2022</a>
  - <a href="https://gitlab.com/ostojic.nina99">Nina Ostojić 46/2022</a>
- - <a href="https://gitlab.com/sofijajan.official">Sofija Janevska 35/2022</a>
+ - <a href="https://github.com/sofijajan.official">Sofija Janevska 35/2022</a>
  - <a href="https://gitlab.com/ognjen_mark">Ognjen Marković 41/2022</a>
  - <a href="https://gitlab.com/Boce03">Bogdan Micić 32/2022</a>
 
